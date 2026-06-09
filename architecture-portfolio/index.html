@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Architecture portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+  <div id="loader">
+  <h1>ARJO STUDIOS</h1>
+</div>
+   <!-- Navbar -->
+  <nav>
+    <h1>ARJO DESIGNS</h1>
+
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h2>Modern Architecture Designs</h2>
+      <p>
+        Showcasing creative and modern architectural projects.
+      </p>
+
+      <button>View Projects</button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+
+  <!-- About Section -->
+<section id="about" class="about">
+
+  <div class="about-container">
+
+    <img 
+      src="https://cdn.corenexis.com/files/c/7778583720.jpg" onclick="openImage(this.src)">
+
+    <div class="about-overlay">
+
+      <h2>About Us</h2>
+
+      <p>
+        We create modern and innovative architectural designs focused on
+        elegance, functionality, and sustainability.
+      </p>
+
+      <p>
+        The portfolio showcases residential, commercial, and interior
+        architecture projects designed with creativity and precision.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- Services Section -->
+
+<section id="services" class="services">
+
+  <div class="services-header">
+
+    <h2>Services</h2>
+
+    <p>
+      Delivering innovative architectural solutions with precision,
+      creativity, and modern design principles.
+    </p>
+
+  </div>
+
+  <div class="services-grid">
+
+    <!-- Card 1 -->
+    <div class="service-card">
+
+      <div class="service-number">01</div>
+
+      <h3>Architectural Design</h3>
+
+      <p>
+        Modern residential and commercial architectural concepts
+        designed with elegance, functionality, and sustainability.
+      </p>
+
+    </div>
+
+    <!-- Card 2 -->
+    <div class="service-card">
+
+      <div class="service-number">02</div>
+
+      <h3>Drafting & Floor Plans</h3>
+
+      <p>
+        Detailed drafting services including floor plans,
+        elevations, sections, and technical architectural drawings.
+      </p>
+
+    </div>
+
+    <!-- Card 3 -->
+    <div class="service-card">
+
+      <div class="service-number">03</div>
+
+      <h3>Interior Design</h3>
+
+      <p>
+        Stylish and modern interior concepts crafted to create
+        functional and visually striking spaces.
+      </p>
+
+    </div>
+
+    <!-- Card 4 -->
+    <div class="service-card">
+
+      <div class="service-number">04</div>
+
+      <h3>3D Visualization</h3>
+
+      <p>
+        High-quality 3D renders and visual presentations to help
+        clients fully experience their projects before construction.
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- Projects Section -->
+<section id="projects" class="projects">
+
+  <h2>Featured Projects</h2>
+
+  <div class="project-grid">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?q=80&w=1000" onclick="openImage(this.src)">
+      <h3>Modern Villa</h3>
+    </div>
+
+    <div class="card">
+      <img src="https://cdn.corenexis.com/files/c/5426774720.jpg" onclick="openImage(this.src)">
+      <h3>Interior Design</h3>
+    </div>
+
+    <div class="card">
+      <img src="https://cdn.corenexis.com/files/c/9954754720.jpg" onclick="openImage(this.src)">
+      <h3>Residential Design</h3>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact">
+
+  <h2>Contact Us</h2>
+
+  <p>Let’s work together on your next architecture project.</p>
+
+  <form>
+    <input type="text" placeholder="Your Name" required>
+    <input type="email" placeholder="Your Email" required>
+    <textarea placeholder="Your Message" rows="5" required></textarea>
+
+    <button type="submit">Send Message</button>
+  </form>
+
+</section>
+
+<div id="lightbox" onclick="closeImage()">
+  <img id="lightbox-img">
+</div>
+
+<!-- FUTURISTIC FOOTER -->
+
+<footer class="footer">
+
+  <div class="footer-container">
+
+    <!-- Brand -->
+    <div class="footer-brand">
+      <h2>ARJO DESIGNS</h2>
+
+      <p>
+        Creating futuristic architecture with elegance,
+        innovation, and modern minimalism.
+      </p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+
+      <a href="#home">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <!-- Contact Info -->
+    <div class="footer-contact">
+      <h3>Contact</h3>
+
+      <p>Email: arjostudio1@gmail.com</p>
+      <p>Phone: +256 770 338 577</p>
+      <p>Kampala</p>
+    </div>
+
+    <!-- Socials -->
+    <div class="footer-socials">
+      <h3>Follow Me</h3>
+
+      <div class="social-icons">
+
+        <a href="#">
+          <i class="fab fa-instagram"></i>
+        </a>
+
+        <a href="#">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+
+        <a href="#">
+          <i class="fab fa-twitter"></i>
+        </a>
+
+        <a href="#">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bottom -->
+  <div class="footer-bottom">
+    <p>© 2026 ARJO DESIGNS. All Rights Reserved.</p>
+  </div>
+
+</footer>
+
+</body>
+
+
+
+
+</html>
